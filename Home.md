@@ -36,5 +36,5 @@ In terms of recipe viewing the mod is generally compatible with every mod made f
 - 1.20.1/1.20.2/1.20.4 [EMI](https://modrinth.com/mod/emi/versions?l=fabric) + [REI](https://modrinth.com/mod/rei/versions?l=fabric)
 - 1.20.3 [REI](https://modrinth.com/mod/rei/versions?l=fabric)
 
-##Contribution
+## Contribution
 If you are willing to help add more content or port the mod then contact then me on discord: nerlow
