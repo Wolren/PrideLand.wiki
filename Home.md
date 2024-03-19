@@ -1,6 +1,9 @@
 ## Table of contents
 - [[Home]]
     - [Description](#description)
+    - [Future](#future)
+    - [Dependencies](#dependencies)
+    - [Compatibility](#compatibility)
 - [[Recipes]]
 
 ## Description
