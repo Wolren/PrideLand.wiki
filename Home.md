@@ -9,7 +9,7 @@
 ## Description
 The goal of this mod is to provide you with a bunch of lgbtqia blocks, decorations, tools, and whatever else one could want to have with their pride flag on it. For the time being the mod is not feature complete, meaning that more content might be added as the time progresses.
 
-![Pride Land Mod display](https://imgur.com/a/KmeV7Wo)
+![Pride Land Mod display](https://i.imgur.com/m6RQCCS.png)
 
 ## Future
 The constitutive goal will be to add:
