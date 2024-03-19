@@ -17,7 +17,7 @@ The constitutive goal will be to add:
 - add 16 flags support to more blocks/items
 - add more flags in general
 
-## Version & Mod Loaders support
+### Version & Mod Loaders support
 
 ### Possibility
 There is also a possibility of adding a whole new pride dimension with mobs, trees, ores etc turned into rainbow/flag versions. However, making & maintaining such a project would require time & dedication I do not possess. So for such far-reaching plans there would have to be more people working on it [Contribution](#contribution)
