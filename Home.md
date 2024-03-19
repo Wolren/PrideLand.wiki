@@ -1,6 +1,6 @@
 ## Table of contents
 - [[Home]]
-> [Description](#description)
+    - [Description](#description)
 - [[Recipes]]
 
 ## Description
