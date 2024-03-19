@@ -23,6 +23,9 @@ All the other recipes not requiring Rainbow Crafting can be crafted correspondin
 ### **Rainbow Planks**
 ![image](https://github.com/Wolren/PrideLand/assets/86470291/c0215e81-11d1-4511-b725-4ac7d6366734)
 
+### **Rainbow Bricks**
+![image](https://github.com/Wolren/PrideLand/assets/86470291/7ddbabf8-a7a8-4c32-876b-1e3a367245ba)
+
 ### **Elytra Recipe**
 ![image](https://github.com/Wolren/PrideLand/assets/86470291/1b2f7e78-44aa-4ab2-874d-7d18f208dee3)
 
