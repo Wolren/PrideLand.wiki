@@ -20,7 +20,14 @@ All the other recipes not requiring Rainbow Crafting can be crafted correspondin
 ### **Glass recipe**
 ![image](https://github.com/Wolren/PrideLand/assets/86470291/05498898-b3a6-4d84-92a3-e10608fc76ad)
 
+### **Rainbow Planks**
+![image](https://github.com/Wolren/PrideLand/assets/86470291/c0215e81-11d1-4511-b725-4ac7d6366734)
 
+### **Elytra Recipe**
+![image](https://github.com/Wolren/PrideLand/assets/86470291/1b2f7e78-44aa-4ab2-874d-7d18f208dee3)
+
+### Rainbow Armor & Tools
+Just combine the Netherite counterparts of what you would like to craft with a Rainbow Dye inside the Rainbow Crafting
 
 
 
