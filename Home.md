@@ -7,9 +7,15 @@
 - [[Recipes]]
 
 ## Description
-The goal of this mod is to provide you with a bunch of lgbtqia blocks, decorations, tools, and whatever else one could want to have with their pride flag on it. For the time being it is not feature complete, meaning that more blocks and items might be added as the time progresses.
+The goal of this mod is to provide you with a bunch of lgbtqia blocks, decorations, tools, and whatever else one could want to have with their pride flag on it. For the time being the mod is not feature complete, meaning that more content might be added as the time progresses.
 
-Future
+## Future
+The constitutive goal will be to add:
+- rainbow versions of more blocks/items/entities
+- add 16 flags support to more blocks/items
+- add more flags in general
+
+There is also a possibility of adding a whole new pride dimension with mobs, trees, ores etc turned into rainbow/flag versions. However, making & maintaining such a project would require time & dedication I do not possess. So for such far-reaching plans there would have to be more people working on it [Contribution](#contribution)
 
 ## Dependencies
 - [Cloth Config API](https://modrinth.com/mod/cloth-config)
