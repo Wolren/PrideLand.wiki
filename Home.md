@@ -1,1 +1,1 @@
-Welcome to the Pride Land wiki!
+# Table of contents
