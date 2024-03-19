@@ -13,3 +13,6 @@ Future
 - [Fabric API](https://modrinth.com/mod/cloth-config/versions?l=fabric)
 
 ## Compatibility
+### 1.20
+- 1.20.1/1.20.2/1.20.4 [EMI](https://modrinth.com/mod/emi/versions?l=fabric) + [REI](https://modrinth.com/mod/rei/versions?l=fabric)
+- 1.20.3 [REI](https://modrinth.com/mod/rei/versions?l=fabric)
